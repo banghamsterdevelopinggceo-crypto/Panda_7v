@@ -1,0 +1,15 @@
+[Unit]
+Description=PandaV7 SMS Notifications API shim
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/node /opt/fisher-node/sms-shim/server.js
+WorkingDirectory=/opt/fisher-node/sms-shim
+Restart=always
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

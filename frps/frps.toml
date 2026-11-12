@@ -1,0 +1,12 @@
+bindPort = 7000
+vhostHTTPPort = 7080
+auth.method = "token"
+auth.token = "fisher_b45fe1d36bb1bb5aee77ca87f12e572d"
+webServer.addr = "127.0.0.1"
+webServer.port = 7500
+webServer.user = "admin"
+webServer.password = "admin123"
+transport.tcpMux = true
+transport.tcpMuxKeepaliveInterval = 30
+transport.heartbeatTimeout = 60
+log.level = "info"
